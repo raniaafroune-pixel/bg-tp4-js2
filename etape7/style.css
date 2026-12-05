@@ -1,0 +1,183 @@
+#table_container {
+    width: 70%;
+    margin: 10px auto;
+    font-family: Calibri, sans-serif;
+}
+
+.col_number {
+    text-align: center;
+    width: 50px;
+}
+
+.col_text {
+    text-align: left;
+    width: 200px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 80px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0;
+}
+
+th {
+    background-color: #0785b9;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#form_container {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid #ddd;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    flex-shrink: 0;
+}
+
+.form_label {
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.form_field {
+    width: 140px;
+    height: 25px;
+    box-sizing: border-box;
+}
+
+.btn-add {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background-color: #218838;
+}
+
+#container_summary {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 5px 10px;
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#container_summary p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+#container_btn {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-consol {
+    background-color: #b58a0a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-consol:hover {
+    background-color: #987306;
+}
+
+.btn-del {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-del:hover {
+    background-color: #cc0000;
+}
+
+
+/* Zone de recherche et de tri */
+#container_tools {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#search_input {
+    width: 250px;
+    height: 28px;
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+/* Bouton Modifier */
+.btn-edit {
+    background-color: #0785b9;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    background-color: #05668f;
+}
+
+/* Bouton Trier */
+.btn-sort {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-sort:hover {
+    background-color: #545b62;
+}

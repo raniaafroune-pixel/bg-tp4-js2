@@ -1,0 +1,42 @@
+.col_number {
+    text-align: center;
+    width: 50px;
+}
+
+.col_text {
+    text-align: left;
+    width: 200px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 80px;
+}
+
+
+table {
+    border-collapse: collapse;
+    width: 70%;
+    margin: auto;
+}
+
+th {
+    background-color: #0785b9;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#table_container {
+    font-family: Calibri, sans-serif;
+}
+
+#table_container button {
+    display: block;
+    margin: 5px auto 0 15%;
+}
+

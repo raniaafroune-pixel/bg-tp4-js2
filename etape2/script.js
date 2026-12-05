@@ -1,0 +1,49 @@
+"use strict";
+
+// Insère UNE ligne dans le tableau (fonction avec paramètres : slide 45)
+function doInsertRowTable(num, nom ,prenom, points){
+    // Recuperer l'element tableau(slide 66)
+    const table = document.getElementsByTagName("table")[0];
+    
+    // Creer un element de type tr (createElement : slide 104)
+    const row = document.createElement("tr");
+
+    // Donner la valeur "row" à l'attribut class (setAttribute : slide 107)
+    row.setAttribute("class", "row");
+    
+    // creer 5 elements de type td (createElement : slide 104)
+    const col1 = document.createElement("td");
+    const col2 = document.createElement("td");
+    const col3 = document.createElement("td");
+    const col4 = document.createElement("td");
+    const col5 = document.createElement("td");
+
+    // Remplir le contenu des cellules (innerText : slide 91)
+    col1.innerText = num;
+    col2.innerText = nom;
+    col3.innerText = prenom;
+    col4.innerText = points;
+
+    // Creer une checkbox
+    const checkbox = document.createElement("input");// (createElement : slide 104)
+    checkbox.setAttribute("type", "checkbox"); // (setAttribute : slide 107)
+
+    col5.append(checkbox); // (append : slide 98)
+
+    // Affecter les classes CSS (setAttribute : slide 107)
+    col1.setAttribute("class", "col_number");
+    col2.setAttribute("class", "col_text");
+    col3.setAttribute("class", "col_text");
+    col4.setAttribute("class", "col_number");
+    col5.setAttribute("class", "col_chkbox");
+
+    // Ajouter les cellules a la ligne (append : slide 98)
+    row.append(col1);
+    row.append(col2);
+    row.append(col3);
+    row.append(col4);
+    row.append(col5);
+
+    // Ajouter la ligne au tableau
+    table.append(row);
+}

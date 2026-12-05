@@ -1,0 +1,109 @@
+
+.col_number {
+    text-align: center;
+    width: 50px;
+}
+
+.col_text {
+    text-align: left;
+    width: 200px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 80px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 70%;
+    margin: auto;
+}
+
+th {
+    background-color: #0785b9;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+
+#table_container {
+    font-family: Calibri, sans-serif;
+}
+
+#form_container {
+    width: 70%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 8px;
+    border: 1px solid #ddd;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    flex-shrink: 0;
+}
+
+.form_label {
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.form_field {
+    width: 140px;
+    height: 25px;
+    box-sizing: border-box;
+}
+
+#table_container button {
+    display: inline-block;
+    margin-top: 0;
+    padding: 3px 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#form_container button {
+    margin: 0;
+    padding: 3px 8px;
+    white-space: nowrap;
+}
+
+#table_container > button {
+    margin-left: 15%;
+}
+
+#table_container button + button {
+    margin-left: 5px;
+}
+
+#container_summary {
+    width: 70%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 5px 10px;
+    background-color: #eeeeee;
+    border: 1px solid #dddddd;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#container_summary p {
+    margin: 5px;
+    font-size: 14px;
+}
